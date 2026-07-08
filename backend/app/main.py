@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from app.routes import health
+from app.routes import health, instances, metrics
 from app.config import settings
 
 app = FastAPI(
@@ -20,6 +20,9 @@ app.add_middleware(
 
 # Register routers
 app.include_router(health.router, tags=["Health Checks"])
+app.include_router(instances.router)
+app.include_router(metrics.router)
+
 
 @app.get("/")
 def read_root():
