@@ -1,0 +1,579 @@
+{
+  "service_type": "ec2",
+  "target_name": "utilization_profile",
+  "model_version": "4.0.0",
+  "shap_expected_base_value": [
+    0.017323272302746773,
+    0.018955424427986145,
+    0.0047540124505758286,
+    0.018926404416561127,
+    0.01732707768678665
+  ],
+  "global_feature_importance": {
+    "cpu_util_mean": 0.08700748533010483,
+    "architecture": 0.051069311797618866,
+    "cpu_util_max": 0.0
+  },
+  "local_explanations": [
+    {
+      "resource_id": "res-ec2-0",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.017323272302746773,
+      "prediction_info": {
+        "predicted_class_index": 0,
+        "predicted_class_name": "Inactive",
+        "confidence_score": 0.23335902392864227,
+        "reconstructed_prediction_margin": 0.08719087392091751
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 10.0,
+          "shap_contribution": 0.06986760348081589
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 10.0,
+          "shap_contribution": 0.06986760348081589
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 10.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-1",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.018955424427986145,
+      "prediction_info": {
+        "predicted_class_index": 1,
+        "predicted_class_name": "Low_Utility",
+        "confidence_score": 0.2266649305820465,
+        "reconstructed_prediction_margin": 0.16819696128368378
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "architecture",
+          "actual_value": 1.0,
+          "shap_contribution": 0.10908310115337372
+        },
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 11.0,
+          "shap_contribution": 0.04015844315290451
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 11.0,
+          "shap_contribution": 0.04015844315290451
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 11.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 1.0,
+          "shap_contribution": 0.10908310115337372
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-2",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.017323272302746773,
+      "prediction_info": {
+        "predicted_class_index": 0,
+        "predicted_class_name": "Inactive",
+        "confidence_score": 0.23335902392864227,
+        "reconstructed_prediction_margin": 0.08719087392091751
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 12.0,
+          "shap_contribution": 0.06986760348081589
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 12.0,
+          "shap_contribution": 0.06986760348081589
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 12.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-3",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.018955424427986145,
+      "prediction_info": {
+        "predicted_class_index": 1,
+        "predicted_class_name": "Low_Utility",
+        "confidence_score": 0.2266649305820465,
+        "reconstructed_prediction_margin": 0.16819696128368378
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "architecture",
+          "actual_value": 1.0,
+          "shap_contribution": 0.10908310115337372
+        },
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 13.0,
+          "shap_contribution": 0.04015844315290451
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 13.0,
+          "shap_contribution": 0.04015844315290451
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 13.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 1.0,
+          "shap_contribution": 0.10908310115337372
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-4",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.01732707768678665,
+      "prediction_info": {
+        "predicted_class_index": 4,
+        "predicted_class_name": "Cyclic",
+        "confidence_score": 0.23315022885799408,
+        "reconstructed_prediction_margin": 0.161508709192276
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 14.0,
+          "shap_contribution": 0.14418163895606995
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 14.0,
+          "shap_contribution": 0.14418163895606995
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 14.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-5",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.017323272302746773,
+      "prediction_info": {
+        "predicted_class_index": 0,
+        "predicted_class_name": "Inactive",
+        "confidence_score": 0.2268930971622467,
+        "reconstructed_prediction_margin": 0.2526806592941284
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 15.0,
+          "shap_contribution": 0.2353573888540268
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 15.0,
+          "shap_contribution": 0.2353573888540268
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 15.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 1.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-6",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.01732707768678665,
+      "prediction_info": {
+        "predicted_class_index": 4,
+        "predicted_class_name": "Cyclic",
+        "confidence_score": 0.21595153212547302,
+        "reconstructed_prediction_margin": 0.08039424568414688
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 16.0,
+          "shap_contribution": 0.06306716799736023
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 16.0,
+          "shap_contribution": 0.06306716799736023
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 16.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-7",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.0047540124505758286,
+      "prediction_info": {
+        "predicted_class_index": 2,
+        "predicted_class_name": "Steady",
+        "confidence_score": 0.20316191017627716,
+        "reconstructed_prediction_margin": 0.11685264855623245
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 17.0,
+          "shap_contribution": 0.11209863424301147
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 17.0,
+          "shap_contribution": 0.11209863424301147
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 17.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 1.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-8",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.01732707768678665,
+      "prediction_info": {
+        "predicted_class_index": 4,
+        "predicted_class_name": "Cyclic",
+        "confidence_score": 0.21603719890117645,
+        "reconstructed_prediction_margin": 0.08039424568414688
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 18.0,
+          "shap_contribution": 0.06306716799736023
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 18.0,
+          "shap_contribution": 0.06306716799736023
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 18.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-9",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.01732707768678665,
+      "prediction_info": {
+        "predicted_class_index": 4,
+        "predicted_class_name": "Cyclic",
+        "confidence_score": 0.22733786702156067,
+        "reconstructed_prediction_margin": 0.25409507751464844
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 19.0,
+          "shap_contribution": 0.2367679923772812
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 19.0,
+          "shap_contribution": 0.2367679923772812
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 19.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 1.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-10",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.017323272302746773,
+      "prediction_info": {
+        "predicted_class_index": 0,
+        "predicted_class_name": "Inactive",
+        "confidence_score": 0.23314745724201202,
+        "reconstructed_prediction_margin": 0.1609712690114975
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 20.0,
+          "shap_contribution": 0.14364799857139587
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 20.0,
+          "shap_contribution": 0.14364799857139587
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 20.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-11",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.018926404416561127,
+      "prediction_info": {
+        "predicted_class_index": 3,
+        "predicted_class_name": "Bursty",
+        "confidence_score": 0.22676733136177063,
+        "reconstructed_prediction_margin": 0.16820991039276123
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "architecture",
+          "actual_value": 1.0,
+          "shap_contribution": 0.10888157039880753
+        },
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 21.0,
+          "shap_contribution": 0.040401920676231384
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 21.0,
+          "shap_contribution": 0.040401920676231384
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 21.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 1.0,
+          "shap_contribution": 0.10888157039880753
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-12",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.01732707768678665,
+      "prediction_info": {
+        "predicted_class_index": 4,
+        "predicted_class_name": "Cyclic",
+        "confidence_score": 0.23334118723869324,
+        "reconstructed_prediction_margin": 0.08690379559993744
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 22.0,
+          "shap_contribution": 0.06957671791315079
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 22.0,
+          "shap_contribution": 0.06957671791315079
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 22.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-13",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.018926404416561127,
+      "prediction_info": {
+        "predicted_class_index": 3,
+        "predicted_class_name": "Bursty",
+        "confidence_score": 0.22676733136177063,
+        "reconstructed_prediction_margin": 0.16820991039276123
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "architecture",
+          "actual_value": 1.0,
+          "shap_contribution": 0.10888157039880753
+        },
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 23.0,
+          "shap_contribution": 0.040401920676231384
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 23.0,
+          "shap_contribution": 0.040401920676231384
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 23.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 1.0,
+          "shap_contribution": 0.10888157039880753
+        }
+      ]
+    },
+    {
+      "resource_id": "res-ec2-14",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.01732707768678665,
+      "prediction_info": {
+        "predicted_class_index": 4,
+        "predicted_class_name": "Cyclic",
+        "confidence_score": 0.23334118723869324,
+        "reconstructed_prediction_margin": 0.08690379559993744
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 24.0,
+          "shap_contribution": 0.06957671791315079
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "cpu_util_mean",
+          "actual_value": 24.0,
+          "shap_contribution": 0.06957671791315079
+        },
+        {
+          "feature_name": "cpu_util_max",
+          "actual_value": 24.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "architecture",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    }
+  ]
+}

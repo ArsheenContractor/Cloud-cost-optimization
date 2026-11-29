@@ -1,0 +1,61 @@
+{
+  "processed_metrics_trigger": {
+    "status": "success",
+    "total_processed": 1280,
+    "new_inserted": 0,
+    "updated": 1280
+  },
+  "recommendations_evaluate": {
+    "status": "success",
+    "candidates_found": 11,
+    "breakdown": {
+      "ec2": 6,
+      "s3": 3,
+      "lambda": 2
+    }
+  },
+  "decision_evaluate": {
+    "status": "success",
+    "decisions_generated": 72,
+    "breakdown": {
+      "Recommend Stop": 8,
+      "Recommend Resize": 8,
+      "Recommend Manual Review": 0,
+      "Recommend Keep Running": 8,
+      "Recommend Delete Bucket": 4,
+      "Recommend Glacier Transition": 4,
+      "Recommend Delete Function": 4,
+      "Recommend Memory Downscale": 4,
+      "Recommend Schedule Stop Start": 8,
+      "Recommend Infrequent Access Transition": 4,
+      "Recommend Multi Tier Lifecycle": 4,
+      "Recommend Keep Standard": 4,
+      "Recommend Keep Current": 4,
+      "Recommend Memory Upscale": 4,
+      "Recommend Concurrency Limit Adjust": 4
+    }
+  },
+  "policy_validate": {
+    "status": "success",
+    "evaluations_created": 16,
+    "evaluations_updated": 0
+  },
+  "system_orchestrate": {
+    "status": "running",
+    "message": "System orchestration pipeline started successfully."
+  },
+  "policy_approve": {
+    "status": "success",
+    "message": "Recommendation 5831 approved by Operator."
+  },
+  "policy_reject": {
+    "status": "success",
+    "message": "Recommendation 5831 rejected by Operator."
+  },
+  "automation_start": {
+    "detail": "Action Blocked: Recommendation not approved. Policy Status: Pending Approval."
+  },
+  "automation_stop": {
+    "detail": "Action Blocked: Recommendation not approved. Policy Status: Pending Approval."
+  }
+}

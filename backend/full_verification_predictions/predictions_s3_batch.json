@@ -1,0 +1,2412 @@
+{
+  "service_type": "s3",
+  "summary": {
+    "total_rows_processed": 60,
+    "successful_predictions": 60,
+    "rows_with_warnings": 0,
+    "failed_rows": 0,
+    "inference_timestamp": "2026-08-09T17:12:45.789320+00:00"
+  },
+  "predictions": [
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-16T15:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.217990443110466,
+          "Low_Utility": 0.12280996888875961,
+          "Steady": 0.22393324971199036,
+          "Bursty": 0.2515677213668823,
+          "Cyclic": 0.1836985945701599
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.44629591703414917,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.15096135437488556,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.786517+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-16T19:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.09831663966178894,
+          "Low_Utility": 0.05538896098732948,
+          "Steady": 0.08664805442094803,
+          "Bursty": 0.6767958402633667,
+          "Cyclic": 0.08285054564476013
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09956395626068115,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.7197578549385071,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.786600+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-16T23:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.0922902449965477,
+          "Low_Utility": 0.051993854343891144,
+          "Steady": 0.1426326036453247,
+          "Bursty": 0.6353111267089844,
+          "Cyclic": 0.07777215540409088
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.11218801140785217,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.4871440827846527,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.786653+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-17T03:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.09229631721973419,
+          "Low_Utility": 0.05199727416038513,
+          "Steady": 0.19032162427902222,
+          "Bursty": 0.5876075029373169,
+          "Cyclic": 0.07777728885412216
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09747188538312912,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.786703+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-17T07:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.0922902449965477,
+          "Low_Utility": 0.051993854343891144,
+          "Steady": 0.1426326036453247,
+          "Bursty": 0.6353111267089844,
+          "Cyclic": 0.07777215540409088
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09747188538312912,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.786751+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-17T11:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.0922902449965477,
+          "Low_Utility": 0.051993854343891144,
+          "Steady": 0.1426326036453247,
+          "Bursty": 0.6353111267089844,
+          "Cyclic": 0.07777215540409088
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.0848478376865387,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.509983479976654,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.786799+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-17T15:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.217990443110466,
+          "Low_Utility": 0.12280996888875961,
+          "Steady": 0.22393324971199036,
+          "Bursty": 0.2515677213668823,
+          "Cyclic": 0.1836985945701599
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.44629591703414917,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.15096135437488556,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.786845+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-17T19:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.09831663966178894,
+          "Low_Utility": 0.05538896098732948,
+          "Steady": 0.08664805442094803,
+          "Bursty": 0.6767958402633667,
+          "Cyclic": 0.08285054564476013
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.0848478376865387,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.7197578549385071,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.786891+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-17T23:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.09617696702480316,
+          "Low_Utility": 0.05418352782726288,
+          "Steady": 0.10652533173561096,
+          "Bursty": 0.6620666980743408,
+          "Cyclic": 0.08104746788740158
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.0848478376865387,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.7197578549385071,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.786940+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-18T03:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Steady",
+        "probabilities": {
+          "Inactive": 0.20613838732242584,
+          "Low_Utility": 0.11613284796476364,
+          "Steady": 0.26612767577171326,
+          "Bursty": 0.2378900945186615,
+          "Cyclic": 0.17371098697185516
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.44629591703414917,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.15096135437488556,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.786988+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-18T07:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.0922902449965477,
+          "Low_Utility": 0.051993854343891144,
+          "Steady": 0.1426326036453247,
+          "Bursty": 0.6353111267089844,
+          "Cyclic": 0.07777215540409088
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09956395626068115,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.7197578549385071,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787037+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-18T11:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.0922902449965477,
+          "Low_Utility": 0.051993854343891144,
+          "Steady": 0.1426326036453247,
+          "Bursty": 0.6353111267089844,
+          "Cyclic": 0.07777215540409088
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09956395626068115,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.7197578549385071,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787086+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-18T15:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Steady",
+        "probabilities": {
+          "Inactive": 0.09803687036037445,
+          "Low_Utility": 0.055231332778930664,
+          "Steady": 0.6509793996810913,
+          "Bursty": 0.11313758045434952,
+          "Cyclic": 0.08261478692293167
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.44629591703414917,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.15096135437488556,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787135+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-18T19:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.14356350898742676,
+          "Low_Utility": 0.16548104584217072,
+          "Steady": 0.27466148138046265,
+          "Bursty": 0.2953142821788788,
+          "Cyclic": 0.1209796890616417
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.16323962807655334,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.5570745468139648,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787182+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-01",
+      "window_end_time": "2026-07-18T23:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.14936330914497375,
+          "Low_Utility": 0.13176748156547546,
+          "Steady": 0.28575748205184937,
+          "Bursty": 0.30724459886550903,
+          "Cyclic": 0.12586712837219238
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.16323962807655334,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.5570745468139648,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787229+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-16T15:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Steady",
+        "probabilities": {
+          "Inactive": 0.09803687036037445,
+          "Low_Utility": 0.055231332778930664,
+          "Steady": 0.6509793996810913,
+          "Bursty": 0.11313758045434952,
+          "Cyclic": 0.08261478692293167
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.44629591703414917,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.33815592527389526,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787275+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-16T19:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.0922902449965477,
+          "Low_Utility": 0.051993854343891144,
+          "Steady": 0.1426326036453247,
+          "Bursty": 0.6353111267089844,
+          "Cyclic": 0.07777215540409088
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09956395626068115,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.7197578549385071,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787321+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-16T23:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.0922902449965477,
+          "Low_Utility": 0.051993854343891144,
+          "Steady": 0.1426326036453247,
+          "Bursty": 0.6353111267089844,
+          "Cyclic": 0.07777215540409088
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09956395626068115,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.7197578549385071,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787368+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-17T03:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Steady",
+        "probabilities": {
+          "Inactive": 0.09803687036037445,
+          "Low_Utility": 0.055231332778930664,
+          "Steady": 0.6509793996810913,
+          "Bursty": 0.11313758045434952,
+          "Cyclic": 0.08261478692293167
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.44629591703414917,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.15096135437488556,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787414+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-17T07:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.09617696702480316,
+          "Low_Utility": 0.05418352782726288,
+          "Steady": 0.10652533173561096,
+          "Bursty": 0.6620666980743408,
+          "Cyclic": 0.08104746788740158
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09956395626068115,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.7197578549385071,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787460+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-17T11:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.09617696702480316,
+          "Low_Utility": 0.05418352782726288,
+          "Steady": 0.10652533173561096,
+          "Bursty": 0.6620666980743408,
+          "Cyclic": 0.08104746788740158
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09956395626068115,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.7197578549385071,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787507+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-17T15:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Steady",
+        "probabilities": {
+          "Inactive": 0.09803687036037445,
+          "Low_Utility": 0.055231332778930664,
+          "Steady": 0.6509793996810913,
+          "Bursty": 0.11313758045434952,
+          "Cyclic": 0.08261478692293167
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.44629591703414917,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.15096135437488556,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787553+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-17T19:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.0922902449965477,
+          "Low_Utility": 0.051993854343891144,
+          "Steady": 0.1426326036453247,
+          "Bursty": 0.6353111267089844,
+          "Cyclic": 0.07777215540409088
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.0848478376865387,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.7197578549385071,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787599+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-17T23:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.0922902449965477,
+          "Low_Utility": 0.051993854343891144,
+          "Steady": 0.1426326036453247,
+          "Bursty": 0.6353111267089844,
+          "Cyclic": 0.07777215540409088
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.0848478376865387,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.6791144609451294,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787645+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-18T03:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Steady",
+        "probabilities": {
+          "Inactive": 0.09803687036037445,
+          "Low_Utility": 0.055231332778930664,
+          "Steady": 0.6509793996810913,
+          "Bursty": 0.11313758045434952,
+          "Cyclic": 0.08261478692293167
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.44629591703414917,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.15096135437488556,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787690+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-18T07:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.0922902449965477,
+          "Low_Utility": 0.051993854343891144,
+          "Steady": 0.1426326036453247,
+          "Bursty": 0.6353111267089844,
+          "Cyclic": 0.07777215540409088
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.0848478376865387,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.7197578549385071,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787736+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-18T11:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.0922902449965477,
+          "Low_Utility": 0.051993854343891144,
+          "Steady": 0.1426326036453247,
+          "Bursty": 0.6353111267089844,
+          "Cyclic": 0.07777215540409088
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.0848478376865387,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.7197578549385071,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787781+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-18T15:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Steady",
+        "probabilities": {
+          "Inactive": 0.09803687036037445,
+          "Low_Utility": 0.055231332778930664,
+          "Steady": 0.6509793996810913,
+          "Bursty": 0.11313758045434952,
+          "Cyclic": 0.08261478692293167
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.44629591703414917,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.15096135437488556,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787827+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-18T19:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.14936330914497375,
+          "Low_Utility": 0.13176748156547546,
+          "Steady": 0.28575748205184937,
+          "Bursty": 0.30724459886550903,
+          "Cyclic": 0.12586712837219238
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.16323962807655334,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.5570745468139648,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787872+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-bursty-04",
+      "window_end_time": "2026-07-18T23:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.14936330914497375,
+          "Low_Utility": 0.13176748156547546,
+          "Steady": 0.28575748205184937,
+          "Bursty": 0.30724459886550903,
+          "Cyclic": 0.12586712837219238
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.16323962807655334,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.5570745468139648,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787918+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-16T15:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8299254775047302,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.787965+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-16T19:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8432208895683289,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788011+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-16T23:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8432208895683289,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788058+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-17T03:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8432208895683289,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788104+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-17T07:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.2019484043121338,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788150+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-17T11:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.2019484043121338,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788195+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-17T15:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8432208895683289,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788240+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-17T19:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8432208895683289,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788286+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-17T23:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8432208895683289,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788332+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-18T03:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8432208895683289,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788378+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-18T07:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8299254775047302,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788425+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-18T11:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8299254775047302,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788481+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-18T15:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8299254775047302,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788530+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-18T19:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8432208895683289,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788576+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-03",
+      "window_end_time": "2026-07-18T23:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.08316391706466675,
+          "Low_Utility": 0.7270423173904419,
+          "Steady": 0.07329370826482773,
+          "Bursty": 0.04641856998205185,
+          "Cyclic": 0.07008147984743118
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8432208895683289,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.0933503657579422,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788622+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-16T15:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.10358494520187378,
+          "Low_Utility": 0.058356981724500656,
+          "Steady": 0.09129109978675842,
+          "Bursty": 0.6594768762588501,
+          "Cyclic": 0.08729011565446854
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09747188538312912,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788668+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-16T19:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.09831663966178894,
+          "Low_Utility": 0.05538896098732948,
+          "Steady": 0.08664805442094803,
+          "Bursty": 0.6767958402633667,
+          "Cyclic": 0.08285054564476013
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09747188538312912,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788714+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-16T23:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.19762197136878967,
+          "Low_Utility": 0.1113349199295044,
+          "Steady": 0.1741674691438675,
+          "Bursty": 0.3503413796424866,
+          "Cyclic": 0.16653428971767426
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.6332488656044006,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788759+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-17T03:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Inactive",
+        "probabilities": {
+          "Inactive": 0.2528402805328369,
+          "Low_Utility": 0.1424434334039688,
+          "Steady": 0.22283224761486053,
+          "Bursty": 0.16881784796714783,
+          "Cyclic": 0.2130662351846695
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09747188538312912,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788806+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-17T07:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.1950061321258545,
+          "Low_Utility": 0.10986123234033585,
+          "Steady": 0.17186208069324493,
+          "Bursty": 0.3589406907558441,
+          "Cyclic": 0.1643299162387848
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09747188538312912,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788852+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-17T11:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Inactive",
+        "probabilities": {
+          "Inactive": 0.24488580226898193,
+          "Low_Utility": 0.13796210289001465,
+          "Steady": 0.21582184731960297,
+          "Bursty": 0.19496716558933258,
+          "Cyclic": 0.20636306703090668
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09747188538312912,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788898+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-17T15:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.19762197136878967,
+          "Low_Utility": 0.1113349199295044,
+          "Steady": 0.1741674691438675,
+          "Bursty": 0.3503413796424866,
+          "Cyclic": 0.16653428971767426
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.09747188538312912,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788943+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-17T19:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Inactive",
+        "probabilities": {
+          "Inactive": 0.2528402805328369,
+          "Low_Utility": 0.1424434334039688,
+          "Steady": 0.22283224761486053,
+          "Bursty": 0.16881784796714783,
+          "Cyclic": 0.2130662351846695
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8432208895683289,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.788989+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-17T23:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.1950061321258545,
+          "Low_Utility": 0.10986123234033585,
+          "Steady": 0.17186208069324493,
+          "Bursty": 0.3589406907558441,
+          "Cyclic": 0.1643299162387848
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8432208895683289,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.789036+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-18T03:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.10358494520187378,
+          "Low_Utility": 0.058356981724500656,
+          "Steady": 0.09129109978675842,
+          "Bursty": 0.6594768762588501,
+          "Cyclic": 0.08729011565446854
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.5754435658454895,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.789082+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-18T07:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.10358494520187378,
+          "Low_Utility": 0.058356981724500656,
+          "Steady": 0.09129109978675842,
+          "Bursty": 0.6594768762588501,
+          "Cyclic": 0.08729011565446854
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.5499101281166077,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.789128+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-18T11:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.1118415892124176,
+          "Low_Utility": 0.08389881253242493,
+          "Steady": 0.09856781363487244,
+          "Bursty": 0.6114438772201538,
+          "Cyclic": 0.09424791485071182
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.6499343514442444,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.789173+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-18T15:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.1950061321258545,
+          "Low_Utility": 0.10986123234033585,
+          "Steady": 0.17186208069324493,
+          "Bursty": 0.3589406907558441,
+          "Cyclic": 0.1643299162387848
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.5632055401802063,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.2845185101032257,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.789218+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-18T19:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Low_Utility",
+        "probabilities": {
+          "Inactive": 0.2110728919506073,
+          "Low_Utility": 0.2569890022277832,
+          "Steady": 0.18602199852466583,
+          "Bursty": 0.16804684698581696,
+          "Cyclic": 0.17786924540996552
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.5632055401802063,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.14073485136032104,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.789263+00:00",
+      "warnings": []
+    },
+    {
+      "resource_id": "synth-s3-low_utility-06",
+      "window_end_time": "2026-07-18T23:00:00+00:00",
+      "utilization_profile": {
+        "predicted_class": "Bursty",
+        "probabilities": {
+          "Inactive": 0.1871473342180252,
+          "Low_Utility": 0.18233053386211395,
+          "Steady": 0.16493599116802216,
+          "Bursty": 0.3078787624835968,
+          "Cyclic": 0.15770739316940308
+        }
+      },
+      "optimization_potential": {
+        "predicted_value": 0.8432208895683289,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "performance_risk": {
+        "predicted_value": 0.14073485136032104,
+        "error_mae_ref": 0.0,
+        "error_rmse_ref": 0.0
+      },
+      "model_provenance": {
+        "utilization_profile": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_utilization_profile_1.0.0.json"
+        },
+        "optimization_potential": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_optimization_potential_1.0.0.json"
+        },
+        "performance_risk": {
+          "model_version": "1.0.0",
+          "model_file": "model_s3_performance_risk_1.0.0.json"
+        }
+      },
+      "inference_timestamp": "2026-08-09T17:12:45.789307+00:00",
+      "warnings": []
+    }
+  ]
+}

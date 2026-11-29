@@ -1,0 +1,67 @@
+{
+  "model_version": "1.0.0",
+  "train_timestamp": "2026-07-19T08:50:44.985015+00:00",
+  "service_type": "lambda",
+  "target_name": "optimization_potential",
+  "ordered_features": [
+    "invocations_sum",
+    "duration_ms_mean",
+    "duration_ms_max",
+    "duration_ms_std",
+    "duration_ms_p95",
+    "errors_sum",
+    "error_rate_mean",
+    "invocations_trend_slope",
+    "consecutive_idle_hours",
+    "peak_mem_util",
+    "active_hours_ratio",
+    "error_spike_frequency",
+    "allocated_memory_mb",
+    "runtime",
+    "architecture",
+    "resource_age_days",
+    "peak_mem_util_is_missing",
+    "peak_mem_util_missing_reason"
+  ],
+  "categorical_encodings": {
+    "runtime": [
+      "nodejs18.x",
+      "python3.11"
+    ],
+    "architecture": [
+      "x86_64"
+    ]
+  },
+  "hyperparameters": {
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "n_estimators": 15,
+    "model_version": "1.0.0",
+    "output_location": "./verifiable_report_models"
+  },
+  "evaluation_metrics": {
+    "mean_squared_error": 0.0883680945434866,
+    "root_mean_squared_error": 0.2972677152727598,
+    "mean_absolute_error": 0.28283119463648115
+  },
+  "feature_importance": {
+    "invocations_sum": 9.025042533874512,
+    "allocated_memory_mb": 3.788127899169922,
+    "peak_mem_util": 0.2565550208091736,
+    "invocations_trend_slope": 0.06279470026493073,
+    "duration_ms_mean": 0.0,
+    "duration_ms_max": 0.0,
+    "duration_ms_std": 0.0,
+    "duration_ms_p95": 0.0,
+    "errors_sum": 0.0,
+    "error_rate_mean": 0.0,
+    "consecutive_idle_hours": 0.0,
+    "active_hours_ratio": 0.0,
+    "error_spike_frequency": 0.0,
+    "runtime": 0.0,
+    "architecture": 0.0,
+    "resource_age_days": 0.0,
+    "peak_mem_util_is_missing": 0.0,
+    "peak_mem_util_missing_reason": 0.0
+  }
+}

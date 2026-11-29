@@ -1,0 +1,520 @@
+{
+  "metrics_summary": {
+    "ec2": [
+      32,
+      0,
+      0,
+      1,
+      0
+    ],
+    "s3": [
+      0,
+      4246,
+      0,
+      0,
+      3
+    ],
+    "lambda": [
+      0,
+      0,
+      128,
+      0,
+      0
+    ],
+    "timestamps": [
+      "2026-08-01T00:07:41.443147+05:30",
+      "2026-08-01T00:07:42.018756+05:30",
+      "2026-08-01T00:07:42.275396+05:30",
+      "2026-08-01T00:07:42.943765+05:30",
+      "2026-08-01T00:10:55.297842+05:30"
+    ]
+  },
+  "resource_detail": {
+    "resource": {
+      "resource_id": "i-0a0b9c2d8e",
+      "resource_type": "ec2",
+      "state": "running",
+      "region": "us-east-1"
+    },
+    "history": [
+      {
+        "id": 19206,
+        "recommendation": "Recommend Stop",
+        "policyResult": "Approved",
+        "executionStatus": "Pending Execution",
+        "timestamp": "2026-08-01T23:44:05.112960+05:30",
+        "savings": 30.37
+      },
+      {
+        "id": 19207,
+        "recommendation": "Recommend Resize",
+        "policyResult": "N/A",
+        "executionStatus": "Pending Execution",
+        "timestamp": "2026-08-01T23:44:05.112960+05:30",
+        "savings": 15.18
+      }
+    ]
+  },
+  "processed_metrics_summary": {
+    "metrics_count": 100,
+    "first_metric": {
+      "timestamp": "2026-08-01T23:43:00+05:30",
+      "id": 93263,
+      "cpu_normalized": 0.0169,
+      "network_total_mb": 0.016,
+      "is_idle": true,
+      "raw_metric_id": 173794,
+      "cpu_utilization": 1.69,
+      "instance_id": "i-07c687f4ec385abf4",
+      "rolling_average_cpu": 1.77,
+      "cpu_load_category": "Low",
+      "created_at": "2026-08-01T23:44:01.304599+05:30"
+    },
+    "summary": {
+      "totalLogs": 100,
+      "avgCpu": 1,
+      "totalNetworkMb": 0.78,
+      "idleDetections": 100,
+      "categories": {
+        "Low": 100,
+        "Moderate": 0,
+        "High": 0
+      },
+      "rawTelemetryCount": 3672,
+      "resourcesCount": 16,
+      "resourcesBreakdown": {
+        "ec2": 8,
+        "s3": 4,
+        "lambda": 4
+      },
+      "processedRecordsStored": 1479,
+      "featuresGenerated": 28,
+      "engineStatus": "Success",
+      "lastExecution": "2026-08-01T23:44:01.304599+05:30",
+      "schedulerStatus": "Running"
+    }
+  },
+  "recommendations_config": {
+    "candidates_count": 11,
+    "first_candidate": {
+      "instance_id": "i-0c4be6217a0dfbb57",
+      "rule_name": "Idle Resource",
+      "metrics_summary": {
+        "avg_cpu": 0.18,
+        "max_cpu": 0.21,
+        "total_network_mb": 0.6185,
+        "mem_util": null,
+        "storage_util": null,
+        "idle_probability": 100.0,
+        "obs_hours": 193,
+        "candidate_status": "Active",
+        "triggered_rules": [
+          "Idle Resource"
+        ],
+        "rule_severity": "Critical",
+        "trigger_reasons": [
+          "EC2 Instance is idle with average CPU utilization of 0.18% (threshold < 5.0%) and total network volume of 0.62 MB (threshold < 5.0 MB) over the last 24 hours."
+        ],
+        "hard_constraint_validation_status": {
+          "is_running": true,
+          "has_telemetry": true
+        },
+        "safety_validation_status": {
+          "is_stopped": false,
+          "is_terminated": false
+        },
+        "rule_metadata": {
+          "cpu_threshold_idle": 5.0,
+          "cpu_threshold_underutilized": 15.0,
+          "cpu_threshold_oversized": 20.0,
+          "network_threshold_idle": 5.0,
+          "network_threshold_underutilized": 50.0
+        }
+      },
+      "is_active": true,
+      "severity": "Critical",
+      "id": 2094,
+      "finding_reason": "EC2 Instance is idle with average CPU utilization of 0.18% (threshold < 5.0%) and total network volume of 0.62 MB (threshold < 5.0 MB) over the last 24 hours.",
+      "created_at": "2026-08-01T23:44:04.856530+05:30"
+    },
+    "stats": {
+      "ec2": {
+        "defined": 3,
+        "evaluated": 24,
+        "triggered": 6
+      },
+      "s3": {
+        "defined": 3,
+        "evaluated": 12,
+        "triggered": 3
+      },
+      "lambda": {
+        "defined": 3,
+        "evaluated": 12,
+        "triggered": 2
+      }
+    },
+    "rules_config": {
+      "ec2": [
+        {
+          "id": 1,
+          "name": "Idle Resource Rule (Critical)",
+          "severity": "Critical",
+          "threshold": "Avg CPU < 5% & Net < 1MB"
+        },
+        {
+          "id": 2,
+          "name": "Underutilized Resource Rule (Warning)",
+          "severity": "Warning",
+          "threshold": "Avg CPU < 15% & Net < 50MB"
+        },
+        {
+          "id": 3,
+          "name": "Oversized Resource Rule (Info)",
+          "severity": "Info",
+          "threshold": "Avg CPU < 20% & Peak CPU < 40%"
+        }
+      ],
+      "s3": [
+        {
+          "id": 1,
+          "name": "Empty Bucket Rule (Critical)",
+          "severity": "Critical",
+          "threshold": "Size < 100KB & Objects = 0"
+        },
+        {
+          "id": 2,
+          "name": "Inactive Bucket Rule (Warning)",
+          "severity": "Warning",
+          "threshold": "Low API request activity"
+        },
+        {
+          "id": 3,
+          "name": "Storage Class Optimization (Info)",
+          "severity": "Info",
+          "threshold": "Size > 10GB & Infrequent Access"
+        }
+      ],
+      "lambda": [
+        {
+          "id": 1,
+          "name": "Unused Function Rule (Critical)",
+          "severity": "Critical",
+          "threshold": "0 Invocations in last 24h"
+        },
+        {
+          "id": 2,
+          "name": "Memory Optimization Rule (Warning)",
+          "severity": "Warning",
+          "threshold": "Peak memory utilization < 20%"
+        },
+        {
+          "id": 3,
+          "name": "Error/Timeout Review (Info)",
+          "severity": "Info",
+          "threshold": "Error rate > 5% or long duration"
+        }
+      ]
+    }
+  },
+  "prediction_summary": {
+    "predictions_count": 16,
+    "first_prediction": {
+      "instance_id": "i-0c4be6217a0dfbb57",
+      "instance_type": "t3.micro",
+      "state": "running",
+      "idle_probability": 100.0,
+      "hourly_rate": 0.0104,
+      "base_monthly_cost": 7.59,
+      "predicted_monthly_cost": 0.0,
+      "active_ratio": 0.0,
+      "cpu_forecast": [
+        {
+          "timestamp": "2026-08-02T00:43:00+05:30",
+          "cpu_predicted": 0.17
+        },
+        {
+          "timestamp": "2026-08-02T01:43:00+05:30",
+          "cpu_predicted": 0.17
+        },
+        {
+          "timestamp": "2026-08-02T02:43:00+05:30",
+          "cpu_predicted": 0.16
+        },
+        {
+          "timestamp": "2026-08-02T03:43:00+05:30",
+          "cpu_predicted": 0.16
+        }
+      ],
+      "reasoning": {
+        "overall_assessment": "Sustained underutilization observed over 193h with low performance risk and 100.0% projected cost variance.",
+        "summary": "High idle probability (100.00%) with stable metric trajectory with minimal slope (-0.00% per hour) over a 193h observation window.",
+        "observation_status": "Established (193 hours of telemetry collected)",
+        "is_provisional": false,
+        "idle_analysis": "Resource exhibits sustained low utilization across 100.00% of recent telemetry intervals.",
+        "trend_analysis": "Linear regression forecast indicates continued underutilization with stable metric trajectory with minimal slope (-0.00% per hour).",
+        "risk_analysis": "Low operational performance risk; 0 statistical anomalies detected in the last 193h.",
+        "cost_analysis": "Predicted monthly cost ($0.00) represents a 100.00% variance from baseline continuous execution ($7.59) based on an active workload ratio of 0.00%."
+      }
+    },
+    "summary": {
+      "ec2": {
+        "avgProb": 48,
+        "anomaliesCount": 33,
+        "baseCost": 598.02,
+        "predCost": 222.5
+      },
+      "s3": {
+        "avgProb": 25,
+        "anomaliesCount": 0,
+        "baseCost": 0.29,
+        "predCost": 0.29
+      },
+      "lambda": {
+        "avgProb": 50,
+        "anomaliesCount": 0,
+        "baseCost": 0.4,
+        "predCost": 0.4
+      }
+    }
+  },
+  "roi": {
+    "baseline_monthly_cost": 230.49,
+    "projected_monthly_savings": 34.93,
+    "realized_monthly_savings": 0.0,
+    "projected_roi_percent": 15.15,
+    "realized_roi_percent": 0.0,
+    "execution_success_rate": 0.0,
+    "approved_count": 242,
+    "success_logs_count": 0,
+    "realized_savings_status": "estimated",
+    "service_cost_breakdown": {
+      "ec2": 230.1,
+      "s3": 0.29,
+      "lambda": 0.11
+    },
+    "service_savings_breakdown": {
+      "ec2": 127.2,
+      "s3": 0.23,
+      "lambda": 0.0
+    },
+    "cost_efficiency_score": 84.85,
+    "optimization_coverage_percent": 100.0
+  },
+  "audit_detail": {
+    "recommendation_id": 17598,
+    "resource": {
+      "resource_id": "i-0a0b9c2d8e",
+      "resource_type": "ec2",
+      "state": "running",
+      "region": "us-east-1",
+      "tags": {
+        "Environment": "Development",
+        "Project": "Core"
+      },
+      "service_metadata": {
+        "instance_type": "t3.medium"
+      }
+    },
+    "decision": {
+      "action": "Recommend Stop",
+      "is_active": false,
+      "is_primary": true,
+      "score": 0.8762,
+      "confidence": 0.9625,
+      "strategy_version": "v1.0.0",
+      "created_at": "2026-08-01T21:07:42.822153+05:30"
+    },
+    "explanation": {
+      "reasoning": "Action 'Recommend Stop' scored 0.8762 (Cost Savings: 1.0 * 0.5, Safety: 1.0 * 0.2, Feasibility: 0.4 * 0.2, Confidence: 0.9625 * 0.1).",
+      "score_breakdown": {
+        "factors": {
+          "cost_savings": 1.0,
+          "performance_safety": 1.0,
+          "operational_feasibility": 0.4,
+          "decision_confidence": 0.9625
+        },
+        "weights": {
+          "cost_savings": 0.5,
+          "performance_safety": 0.2,
+          "operational_feasibility": 0.2,
+          "decision_confidence": 0.1
+        }
+      },
+      "model_version": "fallback-rules",
+      "features": {
+        "avg_cpu": 1.48,
+        "max_cpu": 2.0,
+        "total_network_mb": 0.0064,
+        "mem_util": null,
+        "storage_util": null,
+        "idle_probability": 100.0,
+        "obs_hours": 23,
+        "candidate_status": "Active",
+        "triggered_rules": [
+          "Idle Resource"
+        ],
+        "rule_severity": "Critical",
+        "trigger_reasons": [
+          "EC2 Instance is idle with average CPU utilization of 1.48% (threshold < 5.0%) and total network volume of 0.01 MB (threshold < 5.0 MB) over the last 24 hours."
+        ],
+        "hard_constraint_validation_status": {
+          "is_running": true,
+          "has_telemetry": true
+        },
+        "safety_validation_status": {
+          "is_stopped": false,
+          "is_terminated": false
+        },
+        "rule_metadata": {
+          "cpu_threshold_idle": 5.0,
+          "cpu_threshold_underutilized": 15.0,
+          "cpu_threshold_oversized": 20.0,
+          "network_threshold_idle": 5.0,
+          "network_threshold_underutilized": 50.0
+        }
+      },
+      "shap_summary": {
+        "base_value": 0.0,
+        "contributions": [],
+        "top_positive_contributors": [],
+        "top_negative_contributors": []
+      },
+      "alternative_rankings": [
+        {
+          "decision": "Recommend Stop",
+          "rank_order": 1,
+          "decision_score": 0.8762,
+          "decision_score_breakdown": {
+            "factors": {
+              "cost_savings": 1.0,
+              "performance_safety": 1.0,
+              "operational_feasibility": 0.4,
+              "decision_confidence": 0.9625
+            },
+            "weights": {
+              "cost_savings": 0.5,
+              "performance_safety": 0.2,
+              "operational_feasibility": 0.2,
+              "decision_confidence": 0.1
+            }
+          },
+          "is_primary": true,
+          "is_policy_compliant": true,
+          "estimated_monthly_savings": 30.37,
+          "risk_level": "Low",
+          "rationale": "Action 'Recommend Stop' scored 0.8762 (Cost Savings: 1.0 * 0.5, Safety: 1.0 * 0.2, Feasibility: 0.4 * 0.2, Confidence: 0.9625 * 0.1).",
+          "stacked_factor_scores": {
+            "cost_savings": 0.5,
+            "safety": 0.2,
+            "feasibility": 0.08,
+            "confidence": 0.0963
+          }
+        },
+        {
+          "decision": "Recommend Resize",
+          "rank_order": 2,
+          "decision_score": 0.6562,
+          "decision_score_breakdown": {
+            "factors": {
+              "cost_savings": 0.5,
+              "performance_safety": 1.0,
+              "operational_feasibility": 0.6,
+              "decision_confidence": 0.8625
+            },
+            "weights": {
+              "cost_savings": 0.5,
+              "performance_safety": 0.2,
+              "operational_feasibility": 0.2,
+              "decision_confidence": 0.1
+            }
+          },
+          "is_primary": false,
+          "is_policy_compliant": true,
+          "estimated_monthly_savings": 15.18,
+          "risk_level": "Low",
+          "rationale": "Action 'Recommend Resize' scored 0.6562 (Cost Savings: 0.5 * 0.5, Safety: 1.0 * 0.2, Feasibility: 0.6 * 0.2, Confidence: 0.8625 * 0.1).",
+          "stacked_factor_scores": {
+            "cost_savings": 0.25,
+            "safety": 0.2,
+            "feasibility": 0.12,
+            "confidence": 0.0863
+          }
+        },
+        {
+          "decision": "Recommend Schedule Stop Start",
+          "rank_order": 3,
+          "decision_score": 0.5862,
+          "decision_score_breakdown": {
+            "factors": {
+              "cost_savings": 0.3,
+              "performance_safety": 1.0,
+              "operational_feasibility": 0.75,
+              "decision_confidence": 0.8625
+            },
+            "weights": {
+              "cost_savings": 0.5,
+              "performance_safety": 0.2,
+              "operational_feasibility": 0.2,
+              "decision_confidence": 0.1
+            }
+          },
+          "is_primary": false,
+          "is_policy_compliant": true,
+          "estimated_monthly_savings": 9.11,
+          "risk_level": "Low",
+          "rationale": "Action 'Recommend Schedule Stop Start' scored 0.5862 (Cost Savings: 0.3 * 0.5, Safety: 1.0 * 0.2, Feasibility: 0.75 * 0.2, Confidence: 0.8625 * 0.1).",
+          "stacked_factor_scores": {
+            "cost_savings": 0.15,
+            "safety": 0.2,
+            "feasibility": 0.15,
+            "confidence": 0.0863
+          }
+        },
+        {
+          "decision": "Recommend Keep Running",
+          "rank_order": 4,
+          "decision_score": 0.4923,
+          "decision_score_breakdown": {
+            "factors": {
+              "cost_savings": 0.0,
+              "performance_safety": 1.0,
+              "operational_feasibility": 1.0,
+              "decision_confidence": 0.9225
+            },
+            "weights": {
+              "cost_savings": 0.5,
+              "performance_safety": 0.2,
+              "operational_feasibility": 0.2,
+              "decision_confidence": 0.1
+            }
+          },
+          "is_primary": false,
+          "is_policy_compliant": true,
+          "estimated_monthly_savings": 0.0,
+          "risk_level": "Low",
+          "rationale": "Action 'Recommend Keep Running' scored 0.4923 (Cost Savings: 0.0 * 0.5, Safety: 1.0 * 0.2, Feasibility: 1.0 * 0.2, Confidence: 0.9225 * 0.1).",
+          "stacked_factor_scores": {
+            "cost_savings": 0.0,
+            "safety": 0.2,
+            "feasibility": 0.2,
+            "confidence": 0.0922
+          }
+        }
+      ]
+    },
+    "governance": [],
+    "automation": [],
+    "realized_roi": {
+      "outcome_status": "Expired",
+      "predicted_savings": 30.37,
+      "realized_savings": 0.0,
+      "realization_rate": 0.0,
+      "tracking_window_days": 30,
+      "savings_accrual_description": "Hourly while stopped or resized",
+      "attribution_method": null,
+      "reason_code": "RECOMMENDATION_EXPIRED",
+      "updated_at": "2026-08-01T21:12:56.745677+05:30"
+    }
+  }
+}

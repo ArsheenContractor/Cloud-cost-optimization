@@ -1,0 +1,133 @@
+{
+  "model_version": "1.0.0",
+  "train_timestamp": "2026-08-15T14:48:13.718947+00:00",
+  "service_type": "s3",
+  "target_name": "utilization_profile",
+  "ordered_features": [
+    "bucket_size_mb_mean",
+    "bucket_size_mb_max",
+    "bucket_size_mb_std",
+    "bucket_size_mb_var",
+    "objects_count_mean",
+    "objects_count_max",
+    "objects_count_std",
+    "objects_count_var",
+    "bucket_size_trend_slope",
+    "consecutive_empty_days",
+    "api_requests_mean",
+    "api_requests_max",
+    "api_requests_sum",
+    "api_requests_trend_slope",
+    "active_days_ratio",
+    "inactive_days_ratio",
+    "region",
+    "resource_age_days",
+    "api_requests_is_missing",
+    "api_requests_missing_reason"
+  ],
+  "categorical_encodings": {
+    "region": [
+      "ap-southeast-2",
+      "us-east-1",
+      "us-west-2"
+    ],
+    "api_requests_missing_reason": [
+      "NO_ACTIVITY",
+      "nan"
+    ]
+  },
+  "hyperparameters": {
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "n_estimators": 50,
+    "model_version": "1.0.0",
+    "output_location": "./models"
+  },
+  "evaluation_metrics": {
+    "accuracy": 0.875,
+    "precision_macro": 0.8616071428571428,
+    "recall_macro": 0.8727106227106227,
+    "f1_score_macro": 0.8423872875092387,
+    "confusion_matrix": [
+      [
+        14,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        20,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        7
+      ]
+    ],
+    "classes_order": [
+      "Inactive",
+      "Low_Utility",
+      "Steady",
+      "Bursty",
+      "Cyclic"
+    ]
+  },
+  "feature_importance": {
+    "bucket_size_mb_mean": 11.09904956817627,
+    "api_requests_max": 6.762950897216797,
+    "api_requests_mean": 5.674117088317871,
+    "resource_age_days": 2.7691333293914795,
+    "api_requests_trend_slope": 2.682464838027954,
+    "bucket_size_mb_max": 1.6701974868774414,
+    "bucket_size_trend_slope": 0.9219247698783875,
+    "bucket_size_mb_std": 0.7653602957725525,
+    "objects_count_std": 0.4607076644897461,
+    "bucket_size_mb_var": 0.0,
+    "objects_count_mean": 0.0,
+    "objects_count_max": 0.0,
+    "objects_count_var": 0.0,
+    "consecutive_empty_days": 0.0,
+    "api_requests_sum": 0.0,
+    "active_days_ratio": 0.0,
+    "inactive_days_ratio": 0.0,
+    "region": 0.0,
+    "api_requests_is_missing": 0.0,
+    "api_requests_missing_reason": 0.0
+  },
+  "present_classes": [
+    "Inactive",
+    "Low_Utility",
+    "Steady",
+    "Bursty",
+    "Cyclic"
+  ],
+  "missing_classes": [],
+  "class_mapping": {
+    "Inactive": 0,
+    "Low_Utility": 1,
+    "Steady": 2,
+    "Bursty": 3,
+    "Cyclic": 4
+  }
+}

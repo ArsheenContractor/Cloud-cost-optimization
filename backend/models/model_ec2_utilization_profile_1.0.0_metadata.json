@@ -1,0 +1,174 @@
+{
+  "model_version": "1.0.0",
+  "train_timestamp": "2026-08-15T14:48:13.451865+00:00",
+  "service_type": "ec2",
+  "target_name": "utilization_profile",
+  "ordered_features": [
+    "cpu_util_mean",
+    "cpu_util_max",
+    "cpu_util_min",
+    "cpu_util_std",
+    "cpu_util_var",
+    "cpu_util_p95",
+    "cpu_util_peak_to_avg",
+    "cpu_util_cv",
+    "net_total_mb_mean",
+    "net_total_mb_max",
+    "net_total_mb_sum",
+    "mem_util_mean",
+    "mem_util_max",
+    "storage_util_mean",
+    "storage_util_max",
+    "cpu_trend_slope",
+    "consecutive_idle_hours",
+    "consecutive_high_hours",
+    "weekday_cpu_mean",
+    "weekend_cpu_mean",
+    "business_hour_cpu_mean",
+    "non_business_hour_cpu_mean",
+    "day_cpu_mean",
+    "night_cpu_mean",
+    "active_hours_ratio",
+    "idle_hours_ratio",
+    "cpu_burst_frequency",
+    "vcpu_count",
+    "memory_size_gb",
+    "architecture",
+    "resource_age_days",
+    "memory_is_missing",
+    "memory_missing_reason",
+    "storage_is_missing",
+    "storage_missing_reason",
+    "temporal_weekend_missing",
+    "temporal_weekday_missing",
+    "temporal_business_hour_missing",
+    "temporal_day_missing"
+  ],
+  "categorical_encodings": {
+    "architecture": [
+      "arm64",
+      "x86_64"
+    ],
+    "memory_missing_reason": [
+      "COLLECTION_FAILURE",
+      "nan"
+    ],
+    "storage_missing_reason": [
+      "COLLECTION_FAILURE",
+      "nan"
+    ]
+  },
+  "hyperparameters": {
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "n_estimators": 50,
+    "model_version": "1.0.0",
+    "output_location": "./models"
+  },
+  "evaluation_metrics": {
+    "accuracy": 0.9464285714285714,
+    "precision_macro": 0.9791666666666666,
+    "recall_macro": 0.9166666666666666,
+    "f1_score_macro": 0.9391304347826086,
+    "confusion_matrix": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        33
+      ]
+    ],
+    "classes_order": [
+      "Inactive",
+      "Low_Utility",
+      "Steady",
+      "Bursty",
+      "Cyclic"
+    ]
+  },
+  "feature_importance": {
+    "cpu_util_cv": 13.967037200927734,
+    "mem_util_mean": 13.855132102966309,
+    "consecutive_idle_hours": 8.759449005126953,
+    "cpu_util_mean": 8.121191024780273,
+    "cpu_util_peak_to_avg": 7.97075891494751,
+    "cpu_util_min": 6.205084800720215,
+    "net_total_mb_max": 5.7910332679748535,
+    "mem_util_max": 4.701547622680664,
+    "business_hour_cpu_mean": 4.332742214202881,
+    "cpu_trend_slope": 3.9140145778656006,
+    "storage_util_mean": 2.90006685256958,
+    "cpu_burst_frequency": 2.8256702423095703,
+    "resource_age_days": 2.778132915496826,
+    "storage_util_max": 2.688422679901123,
+    "net_total_mb_mean": 2.1014225482940674,
+    "weekend_cpu_mean": 1.9141645431518555,
+    "day_cpu_mean": 1.751094102859497,
+    "weekday_cpu_mean": 1.6831355094909668,
+    "night_cpu_mean": 1.5601311922073364,
+    "cpu_util_std": 0.8553057909011841,
+    "net_total_mb_sum": 0.8387938737869263,
+    "non_business_hour_cpu_mean": 0.6760948300361633,
+    "cpu_util_max": 0.6751390099525452,
+    "idle_hours_ratio": 0.1388685405254364,
+    "cpu_util_var": 0.0,
+    "cpu_util_p95": 0.0,
+    "consecutive_high_hours": 0.0,
+    "active_hours_ratio": 0.0,
+    "vcpu_count": 0.0,
+    "memory_size_gb": 0.0,
+    "architecture": 0.0,
+    "memory_is_missing": 0.0,
+    "memory_missing_reason": 0.0,
+    "storage_is_missing": 0.0,
+    "storage_missing_reason": 0.0,
+    "temporal_weekend_missing": 0.0,
+    "temporal_weekday_missing": 0.0,
+    "temporal_business_hour_missing": 0.0,
+    "temporal_day_missing": 0.0
+  },
+  "present_classes": [
+    "Inactive",
+    "Low_Utility",
+    "Steady",
+    "Bursty",
+    "Cyclic"
+  ],
+  "missing_classes": [],
+  "class_mapping": {
+    "Inactive": 0,
+    "Low_Utility": 1,
+    "Steady": 2,
+    "Bursty": 3,
+    "Cyclic": 4
+  }
+}

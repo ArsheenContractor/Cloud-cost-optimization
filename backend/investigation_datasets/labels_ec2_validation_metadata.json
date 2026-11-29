@@ -1,0 +1,61 @@
+{
+  "label_version": "1.0.0",
+  "label_generation_timestamp": "2026-07-19T07:57:10.713935+00:00",
+  "label_generation_method": "oracle_future_window",
+  "service_type": "ec2",
+  "dataset_split": "validation",
+  "row_count": 56,
+  "label_schema": {
+    "resource_id": "object",
+    "window_end_time": "object",
+    "utilization_profile": "object",
+    "optimization_potential": "float64",
+    "performance_risk": "float64",
+    "label_version": "object",
+    "label_generation_timestamp": "object",
+    "label_generation_method": "object"
+  },
+  "exclusion_metrics": {
+    "total_samples_processed": 60,
+    "samples_labeled": 56,
+    "samples_excluded_insufficient_telemetry": 4,
+    "exclusion_reasons": {
+      "resource_terminated_early": 0,
+      "insufficient_telemetry_coverage": 4
+    }
+  },
+  "distribution_statistics": {
+    "utilization_profile_counts": {
+      "Cyclic": 30,
+      "Steady": 14,
+      "Inactive": 10,
+      "Low_Utility": 2
+    },
+    "utilization_profile_ratios_pct": {
+      "Cyclic": 53.57,
+      "Steady": 25.0,
+      "Inactive": 17.86,
+      "Low_Utility": 3.57
+    },
+    "optimization_potential": {
+      "count": 56.0,
+      "mean": 0.173525,
+      "std": 0.3032741185792156,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.173525,
+      "max": 0.6941
+    },
+    "performance_risk": {
+      "count": 56.0,
+      "mean": 0.16530714285714287,
+      "std": 0.17543142442368947,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.1,
+      "75%": 0.2857,
+      "max": 0.4286
+    }
+  }
+}

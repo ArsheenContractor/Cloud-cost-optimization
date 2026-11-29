@@ -1,0 +1,5 @@
+resource_id,window_end_time,bucket_size_mb_mean,objects_count_mean,api_requests_mean
+s3-demo-bucket-major,2026-08-09T10:55:00+05:30,10.0,10.0,10.0
+s3-archive-bucket,2026-08-09T10:55:00+05:30,10.0,10.0,10.0
+s3-payments-raw,2026-08-09T10:55:00+05:30,10.0,10.0,10.0
+s3-temp-assets,2026-08-09T10:55:00+05:30,10.0,10.0,10.0

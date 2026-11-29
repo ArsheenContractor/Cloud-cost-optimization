@@ -1,0 +1,14 @@
+{
+  "feature_version": "2.0.0",
+  "dataset_version": "2.0.0",
+  "service_type": "ec2",
+  "dataset_split": "train",
+  "features_list": [
+    "cpu_util_mean",
+    "cpu_util_max",
+    "cpu_util_min",
+    "mem_util_mean",
+    "storage_util_mean"
+  ],
+  "label_columns": []
+}

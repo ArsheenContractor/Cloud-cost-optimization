@@ -1,0 +1,65 @@
+{
+  "model_version": "1.0.0",
+  "train_timestamp": "2026-08-15T14:48:13.952351+00:00",
+  "service_type": "lambda",
+  "target_name": "performance_risk",
+  "ordered_features": [
+    "invocations_sum",
+    "duration_ms_mean",
+    "duration_ms_max",
+    "duration_ms_std",
+    "duration_ms_p95",
+    "errors_sum",
+    "error_rate_mean",
+    "invocations_trend_slope",
+    "consecutive_idle_hours",
+    "active_hours_ratio",
+    "error_spike_frequency",
+    "allocated_memory_mb",
+    "timeout",
+    "runtime",
+    "architecture",
+    "resource_age_days",
+    "lambda_idle_missing"
+  ],
+  "categorical_encodings": {
+    "runtime": [
+      "nodejs18.x",
+      "python3.11"
+    ],
+    "architecture": [
+      "x86_64"
+    ]
+  },
+  "hyperparameters": {
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "n_estimators": 50,
+    "model_version": "1.0.0",
+    "output_location": "./models"
+  },
+  "evaluation_metrics": {
+    "mean_squared_error": 8.250058690349942e-05,
+    "root_mean_squared_error": 0.00908298337020934,
+    "mean_absolute_error": 0.0042160695523237686
+  },
+  "feature_importance": {
+    "errors_sum": 0.43670183420181274,
+    "resource_age_days": 0.04093675687909126,
+    "duration_ms_mean": 0.01349297259002924,
+    "duration_ms_max": 0.007439295761287212,
+    "invocations_trend_slope": 0.003743384499102831,
+    "consecutive_idle_hours": 0.0011501546250656247,
+    "invocations_sum": 0.0011279485188424587,
+    "duration_ms_std": 0.0004138169751968235,
+    "allocated_memory_mb": 5.62345448997803e-05,
+    "active_hours_ratio": 5.0341084715910256e-05,
+    "error_rate_mean": 2.6945403078570962e-05,
+    "duration_ms_p95": 0.0,
+    "error_spike_frequency": 0.0,
+    "timeout": 0.0,
+    "runtime": 0.0,
+    "architecture": 0.0,
+    "lambda_idle_missing": 0.0
+  }
+}

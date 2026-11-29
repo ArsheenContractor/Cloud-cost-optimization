@@ -1,0 +1,127 @@
+{
+  "model_version": "1.0.0",
+  "train_timestamp": "2026-07-19T08:50:44.971477+00:00",
+  "service_type": "lambda",
+  "target_name": "utilization_profile",
+  "ordered_features": [
+    "invocations_sum",
+    "duration_ms_mean",
+    "duration_ms_max",
+    "duration_ms_std",
+    "duration_ms_p95",
+    "errors_sum",
+    "error_rate_mean",
+    "invocations_trend_slope",
+    "consecutive_idle_hours",
+    "peak_mem_util",
+    "active_hours_ratio",
+    "error_spike_frequency",
+    "allocated_memory_mb",
+    "runtime",
+    "architecture",
+    "resource_age_days",
+    "peak_mem_util_is_missing",
+    "peak_mem_util_missing_reason"
+  ],
+  "categorical_encodings": {
+    "runtime": [
+      "nodejs18.x",
+      "python3.11"
+    ],
+    "architecture": [
+      "x86_64"
+    ]
+  },
+  "hyperparameters": {
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "n_estimators": 15,
+    "model_version": "1.0.0",
+    "output_location": "./verifiable_report_models"
+  },
+  "evaluation_metrics": {
+    "accuracy": 0.9714285714285714,
+    "precision_macro": 0.9750915750915752,
+    "recall_macro": 0.95,
+    "f1_score_macro": 0.9585505226480837,
+    "confusion_matrix": [
+      [
+        14,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        20,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        6,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        12
+      ]
+    ],
+    "classes_order": [
+      "Inactive",
+      "Low_Utility",
+      "Steady",
+      "Bursty",
+      "Cyclic"
+    ]
+  },
+  "feature_importance": {
+    "peak_mem_util": 41.87383270263672,
+    "duration_ms_mean": 28.75178337097168,
+    "duration_ms_std": 24.390762329101562,
+    "invocations_sum": 21.447668075561523,
+    "invocations_trend_slope": 5.97755765914917,
+    "resource_age_days": 1.724469780921936,
+    "duration_ms_max": 0.7163222432136536,
+    "duration_ms_p95": 0.0,
+    "errors_sum": 0.0,
+    "error_rate_mean": 0.0,
+    "consecutive_idle_hours": 0.0,
+    "active_hours_ratio": 0.0,
+    "error_spike_frequency": 0.0,
+    "allocated_memory_mb": 0.0,
+    "runtime": 0.0,
+    "architecture": 0.0,
+    "peak_mem_util_is_missing": 0.0,
+    "peak_mem_util_missing_reason": 0.0
+  },
+  "present_classes": [
+    "Inactive",
+    "Low_Utility",
+    "Steady",
+    "Bursty",
+    "Cyclic"
+  ],
+  "missing_classes": [],
+  "class_mapping": {
+    "Inactive": 0,
+    "Low_Utility": 1,
+    "Steady": 2,
+    "Bursty": 3,
+    "Cyclic": 4
+  }
+}

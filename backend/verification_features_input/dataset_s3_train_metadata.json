@@ -1,0 +1,12 @@
+{
+  "feature_version": "2.0.0",
+  "dataset_version": "2.0.0",
+  "service_type": "s3",
+  "dataset_split": "train",
+  "features_list": [
+    "bucket_size_mb_mean",
+    "objects_count_mean",
+    "api_requests_mean"
+  ],
+  "label_columns": []
+}

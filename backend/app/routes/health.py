@@ -29,7 +29,7 @@ def check_health(db: Session = Depends(get_db)):
     # 2. Test AWS boto3 configuration
     try:
         # If credentials are mock values, flag as configured but in mockup state
-        if settings.AWS_ACCESS_KEY_ID == "mock_aws_key":
+        if settings.is_aws_mock_mode():
             health_status["aws"]["status"] = "mock_mode"
             health_status["aws"]["error"] = "Using default mock credentials from config"
         else:

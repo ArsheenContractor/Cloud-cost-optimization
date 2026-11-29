@@ -1,0 +1,158 @@
+{
+  "model_version": "1.0.0",
+  "train_timestamp": "2026-08-09T17:12:44.991153+00:00",
+  "service_type": "ec2",
+  "target_name": "utilization_profile",
+  "ordered_features": [
+    "cpu_util_mean",
+    "cpu_util_max",
+    "cpu_util_min",
+    "cpu_util_std",
+    "cpu_util_var",
+    "cpu_util_p95",
+    "cpu_util_peak_to_avg",
+    "cpu_util_cv",
+    "net_total_mb_mean",
+    "net_total_mb_max",
+    "net_total_mb_sum",
+    "mem_util_mean",
+    "mem_util_max",
+    "storage_util_mean",
+    "storage_util_max",
+    "cpu_trend_slope",
+    "consecutive_idle_hours",
+    "consecutive_high_hours",
+    "weekday_cpu_mean",
+    "weekend_cpu_mean",
+    "business_hour_cpu_mean",
+    "non_business_hour_cpu_mean",
+    "day_cpu_mean",
+    "night_cpu_mean",
+    "active_hours_ratio",
+    "idle_hours_ratio",
+    "cpu_burst_frequency",
+    "vcpu_count",
+    "memory_size_gb",
+    "architecture",
+    "resource_age_days",
+    "memory_is_missing",
+    "memory_missing_reason",
+    "storage_is_missing",
+    "storage_missing_reason"
+  ],
+  "categorical_encodings": {
+    "architecture": [
+      "arm64",
+      "x86_64"
+    ]
+  },
+  "hyperparameters": {
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "n_estimators": 15,
+    "model_version": "1.0.0",
+    "output_location": "./full_verification_models"
+  },
+  "evaluation_metrics": {
+    "accuracy": 0.8214285714285714,
+    "precision_macro": 0.6566951566951567,
+    "recall_macro": 0.5556818181818182,
+    "f1_score_macro": 0.5492705167173252,
+    "confusion_matrix": [
+      [
+        19,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        8,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        24,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "classes_order": [
+      "Inactive",
+      "Low_Utility",
+      "Steady",
+      "Bursty",
+      "Cyclic"
+    ]
+  },
+  "feature_importance": {
+    "cpu_util_cv": 41.43400955200195,
+    "consecutive_idle_hours": 38.25054931640625,
+    "cpu_util_peak_to_avg": 30.233617782592773,
+    "mem_util_mean": 22.23583221435547,
+    "mem_util_max": 11.563506126403809,
+    "net_total_mb_mean": 10.346245765686035,
+    "weekday_cpu_mean": 9.25539493560791,
+    "cpu_util_mean": 6.978830337524414,
+    "storage_util_mean": 6.5009002685546875,
+    "cpu_trend_slope": 5.84864616394043,
+    "cpu_util_min": 3.4163835048675537,
+    "cpu_burst_frequency": 2.81593918800354,
+    "day_cpu_mean": 2.3444342613220215,
+    "weekend_cpu_mean": 2.1491425037384033,
+    "business_hour_cpu_mean": 1.3582777976989746,
+    "storage_util_max": 0.8917754888534546,
+    "net_total_mb_max": 0.8726646304130554,
+    "cpu_util_std": 0.693045437335968,
+    "non_business_hour_cpu_mean": 0.6018838882446289,
+    "cpu_util_max": 0.5147929191589355,
+    "cpu_util_var": 0.0,
+    "cpu_util_p95": 0.0,
+    "net_total_mb_sum": 0.0,
+    "consecutive_high_hours": 0.0,
+    "night_cpu_mean": 0.0,
+    "active_hours_ratio": 0.0,
+    "idle_hours_ratio": 0.0,
+    "vcpu_count": 0.0,
+    "memory_size_gb": 0.0,
+    "architecture": 0.0,
+    "resource_age_days": 0.0,
+    "memory_is_missing": 0.0,
+    "memory_missing_reason": 0.0,
+    "storage_is_missing": 0.0,
+    "storage_missing_reason": 0.0
+  },
+  "present_classes": [
+    "Inactive",
+    "Low_Utility",
+    "Steady",
+    "Bursty",
+    "Cyclic"
+  ],
+  "missing_classes": [],
+  "class_mapping": {
+    "Inactive": 0,
+    "Low_Utility": 1,
+    "Steady": 2,
+    "Bursty": 3,
+    "Cyclic": 4
+  }
+}

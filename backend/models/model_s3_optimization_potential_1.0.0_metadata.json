@@ -1,0 +1,73 @@
+{
+  "model_version": "1.0.0",
+  "train_timestamp": "2026-08-15T14:48:13.748908+00:00",
+  "service_type": "s3",
+  "target_name": "optimization_potential",
+  "ordered_features": [
+    "bucket_size_mb_mean",
+    "bucket_size_mb_max",
+    "bucket_size_mb_std",
+    "bucket_size_mb_var",
+    "objects_count_mean",
+    "objects_count_max",
+    "objects_count_std",
+    "objects_count_var",
+    "bucket_size_trend_slope",
+    "consecutive_empty_days",
+    "api_requests_mean",
+    "api_requests_max",
+    "api_requests_sum",
+    "api_requests_trend_slope",
+    "active_days_ratio",
+    "inactive_days_ratio",
+    "region",
+    "resource_age_days",
+    "api_requests_is_missing",
+    "api_requests_missing_reason"
+  ],
+  "categorical_encodings": {
+    "region": [
+      "ap-southeast-2",
+      "us-east-1",
+      "us-west-2"
+    ],
+    "api_requests_missing_reason": [
+      "NO_ACTIVITY",
+      "nan"
+    ]
+  },
+  "hyperparameters": {
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "n_estimators": 50,
+    "model_version": "1.0.0",
+    "output_location": "./models"
+  },
+  "evaluation_metrics": {
+    "mean_squared_error": 0.0014558403078596216,
+    "root_mean_squared_error": 0.03815547546368177,
+    "mean_absolute_error": 0.017237487472527263
+  },
+  "feature_importance": {
+    "bucket_size_mb_mean": 1.7345713376998901,
+    "api_requests_mean": 1.0508235692977905,
+    "api_requests_trend_slope": 0.18291036784648895,
+    "api_requests_max": 0.13275064527988434,
+    "objects_count_std": 0.12155372649431229,
+    "bucket_size_mb_std": 0.09897307306528091,
+    "resource_age_days": 0.07119157910346985,
+    "bucket_size_mb_max": 0.06154802069067955,
+    "api_requests_sum": 0.0047538019716739655,
+    "objects_count_mean": 0.0018105661729350686,
+    "bucket_size_mb_var": 0.0,
+    "objects_count_max": 0.0,
+    "objects_count_var": 0.0,
+    "bucket_size_trend_slope": 0.0,
+    "consecutive_empty_days": 0.0,
+    "active_days_ratio": 0.0,
+    "inactive_days_ratio": 0.0,
+    "region": 0.0,
+    "api_requests_is_missing": 0.0,
+    "api_requests_missing_reason": 0.0
+  }
+}

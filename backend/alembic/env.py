@@ -18,8 +18,9 @@ import app.models  # load models to populate Base.metadata
 # access to the values within the .ini file in use.
 config = context.config
 
-# Dynamically set database URL from application config settings
-config.set_main_option('sqlalchemy.url', settings.DATABASE_URL)
+# Dynamically set database URL: use ADMIN_DATABASE_URL for migrations
+migration_db_url = settings.ADMIN_DATABASE_URL or settings.DATABASE_URL
+config.set_main_option('sqlalchemy.url', migration_db_url)
 
 # Interpret the config file for Python logging.
 # This line sets up loggers basically.

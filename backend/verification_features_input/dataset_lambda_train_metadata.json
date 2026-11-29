@@ -1,0 +1,12 @@
+{
+  "feature_version": "2.0.0",
+  "dataset_version": "2.0.0",
+  "service_type": "lambda",
+  "dataset_split": "train",
+  "features_list": [
+    "invocations_sum",
+    "duration_ms_mean",
+    "peak_mem_util"
+  ],
+  "label_columns": []
+}

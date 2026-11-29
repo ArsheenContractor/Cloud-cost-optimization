@@ -1,0 +1,5 @@
+resource_id,window_end_time,invocations_sum,duration_ms_mean,peak_mem_util
+cloud-cost-lambda,2026-08-09T10:55:00+05:30,10.0,10.0,10.0
+auth-verify-token,2026-08-09T10:55:00+05:30,10.0,10.0,10.0
+payment-webhook-handler,2026-08-09T10:55:00+05:30,10.0,10.0,10.0
+image-resizer-worker,2026-08-09T10:55:00+05:30,10.0,10.0,10.0

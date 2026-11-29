@@ -1,0 +1,583 @@
+{
+  "service_type": "s3",
+  "target_name": "optimization_potential",
+  "model_version": "4.0.0",
+  "shap_expected_base_value": 0.6100192070007324,
+  "global_feature_importance": {
+    "bucket_size_mb_mean": 0.06218599155545235,
+    "objects_count_mean": 0.0,
+    "region": 0.0
+  },
+  "local_explanations": [
+    {
+      "resource_id": "res-s3-0",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.5158360004425049,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.5158359408378601
+      },
+      "top_positive_contributors": [],
+      "top_negative_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 10.0,
+          "shap_contribution": -0.09418325871229172
+        }
+      ],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 10.0,
+          "shap_contribution": -0.09418325871229172
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 10.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-1",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.5158360004425049,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.5158359408378601
+      },
+      "top_positive_contributors": [],
+      "top_negative_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 11.0,
+          "shap_contribution": -0.09418325871229172
+        }
+      ],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 11.0,
+          "shap_contribution": -0.09418325871229172
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 11.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 1.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-2",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.5158360004425049,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.5158359408378601
+      },
+      "top_positive_contributors": [],
+      "top_negative_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 12.0,
+          "shap_contribution": -0.09418325871229172
+        }
+      ],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 12.0,
+          "shap_contribution": -0.09418325871229172
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 12.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-3",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.5293121933937073,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.5293121337890625
+      },
+      "top_positive_contributors": [],
+      "top_negative_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 13.0,
+          "shap_contribution": -0.08070707321166992
+        }
+      ],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 13.0,
+          "shap_contribution": -0.08070707321166992
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 13.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 1.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-4",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.5551822781562805,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.5551822185516357
+      },
+      "top_positive_contributors": [],
+      "top_negative_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 14.0,
+          "shap_contribution": -0.05483696237206459
+        }
+      ],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 14.0,
+          "shap_contribution": -0.05483696237206459
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 14.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-5",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.5795837044715881,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.5795837044715881
+      },
+      "top_positive_contributors": [],
+      "top_negative_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 15.0,
+          "shap_contribution": -0.030435476452112198
+        }
+      ],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 15.0,
+          "shap_contribution": -0.030435476452112198
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 15.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 1.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-6",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.5921534895896912,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.5921535491943359
+      },
+      "top_positive_contributors": [],
+      "top_negative_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 16.0,
+          "shap_contribution": -0.017865682020783424
+        }
+      ],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 16.0,
+          "shap_contribution": -0.017865682020783424
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 16.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-7",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.6104313135147095,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.6104312539100647
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 17.0,
+          "shap_contribution": 0.00041207391768693924
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 17.0,
+          "shap_contribution": 0.00041207391768693924
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 17.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 1.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-8",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.627592921257019,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.627592921257019
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 18.0,
+          "shap_contribution": 0.017573710530996323
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 18.0,
+          "shap_contribution": 0.017573710530996323
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 18.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-9",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.6401190757751465,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.6401190757751465
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 19.0,
+          "shap_contribution": 0.030099861323833466
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 19.0,
+          "shap_contribution": 0.030099861323833466
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 19.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 1.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-10",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.6655958294868469,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.6655958890914917
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 20.0,
+          "shap_contribution": 0.05557667091488838
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 20.0,
+          "shap_contribution": 0.05557667091488838
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 20.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-11",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.6903838515281677,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.6903838515281677
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 21.0,
+          "shap_contribution": 0.08036462217569351
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 21.0,
+          "shap_contribution": 0.08036462217569351
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 21.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 1.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-12",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.7041418552398682,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.7041418552398682
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 22.0,
+          "shap_contribution": 0.09412267059087753
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 22.0,
+          "shap_contribution": 0.09412267059087753
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 22.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-13",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.7041418552398682,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.7041418552398682
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 23.0,
+          "shap_contribution": 0.09412267059087753
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 23.0,
+          "shap_contribution": 0.09412267059087753
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 23.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 1.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-s3-14",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.6100192070007324,
+      "prediction_info": {
+        "predicted_value": 0.7041418552398682,
+        "evaluation_reference": {
+          "mae": 0.045,
+          "rmse": 0.065
+        },
+        "reconstructed_prediction": 0.7041418552398682
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 24.0,
+          "shap_contribution": 0.09412267059087753
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "bucket_size_mb_mean",
+          "actual_value": 24.0,
+          "shap_contribution": 0.09412267059087753
+        },
+        {
+          "feature_name": "objects_count_mean",
+          "actual_value": 24.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "region",
+          "actual_value": 0.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    }
+  ]
+}

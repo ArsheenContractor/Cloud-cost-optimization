@@ -1,0 +1,68 @@
+{
+  "model_version": "1.0.0",
+  "train_timestamp": "2026-08-09T17:12:45.282557+00:00",
+  "service_type": "s3",
+  "target_name": "optimization_potential",
+  "ordered_features": [
+    "bucket_size_mb_mean",
+    "bucket_size_mb_max",
+    "bucket_size_mb_std",
+    "bucket_size_mb_var",
+    "objects_count_mean",
+    "objects_count_max",
+    "objects_count_std",
+    "objects_count_var",
+    "bucket_size_trend_slope",
+    "consecutive_empty_days",
+    "api_requests_mean",
+    "api_requests_max",
+    "api_requests_sum",
+    "api_requests_trend_slope",
+    "active_days_ratio",
+    "inactive_days_ratio",
+    "region",
+    "resource_age_days",
+    "api_requests_is_missing",
+    "api_requests_missing_reason"
+  ],
+  "categorical_encodings": {
+    "region": [
+      "us-east-1",
+      "us-west-2"
+    ]
+  },
+  "hyperparameters": {
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "n_estimators": 15,
+    "model_version": "1.0.0",
+    "output_location": "./full_verification_models"
+  },
+  "evaluation_metrics": {
+    "mean_squared_error": 0.09214917594343844,
+    "root_mean_squared_error": 0.30356082741921503,
+    "mean_absolute_error": 0.19827450405061242
+  },
+  "feature_importance": {
+    "bucket_size_mb_max": 17.194568634033203,
+    "bucket_size_mb_std": 4.2339582443237305,
+    "api_requests_trend_slope": 0.6323449015617371,
+    "api_requests_mean": 0.5557823777198792,
+    "api_requests_max": 0.18794162571430206,
+    "bucket_size_mb_mean": 0.16379372775554657,
+    "bucket_size_trend_slope": 0.04697751998901367,
+    "resource_age_days": 0.0435723252594471,
+    "bucket_size_mb_var": 0.0,
+    "objects_count_mean": 0.0,
+    "objects_count_max": 0.0,
+    "objects_count_std": 0.0,
+    "objects_count_var": 0.0,
+    "consecutive_empty_days": 0.0,
+    "api_requests_sum": 0.0,
+    "active_days_ratio": 0.0,
+    "inactive_days_ratio": 0.0,
+    "region": 0.0,
+    "api_requests_is_missing": 0.0,
+    "api_requests_missing_reason": 0.0
+  }
+}

@@ -1,0 +1,559 @@
+{
+  "service_type": "lambda",
+  "target_name": "utilization_profile",
+  "model_version": "4.0.0",
+  "shap_expected_base_value": [
+    0.017208918929100037,
+    0.011728746816515923,
+    0.00484662177041173,
+    0.01172247901558876,
+    0.01719067431986332
+  ],
+  "global_feature_importance": {
+    "invocations_sum": 0.12303709983825684,
+    "duration_ms_mean": 0.0,
+    "peak_mem_util": 0.0
+  },
+  "local_explanations": [
+    {
+      "resource_id": "res-lambda-0",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.011728746816515923,
+      "prediction_info": {
+        "predicted_class_index": 1,
+        "predicted_class_name": "Low_Utility",
+        "confidence_score": 0.22480566799640656,
+        "reconstructed_prediction_margin": 0.1423329859972
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 10.0,
+          "shap_contribution": 0.13060423731803894
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 10.0,
+          "shap_contribution": 0.13060423731803894
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 10.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 10.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-1",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.011728746816515923,
+      "prediction_info": {
+        "predicted_class_index": 1,
+        "predicted_class_name": "Low_Utility",
+        "confidence_score": 0.22480566799640656,
+        "reconstructed_prediction_margin": 0.1423329859972
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 11.0,
+          "shap_contribution": 0.13060423731803894
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 11.0,
+          "shap_contribution": 0.13060423731803894
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 11.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 11.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-2",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.011728746816515923,
+      "prediction_info": {
+        "predicted_class_index": 1,
+        "predicted_class_name": "Low_Utility",
+        "confidence_score": 0.22480566799640656,
+        "reconstructed_prediction_margin": 0.1423329859972
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 12.0,
+          "shap_contribution": 0.13060423731803894
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 12.0,
+          "shap_contribution": 0.13060423731803894
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 12.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 12.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-3",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.011728746816515923,
+      "prediction_info": {
+        "predicted_class_index": 1,
+        "predicted_class_name": "Low_Utility",
+        "confidence_score": 0.22058868408203125,
+        "reconstructed_prediction_margin": 0.11797120422124863
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 13.0,
+          "shap_contribution": 0.10624245554208755
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 13.0,
+          "shap_contribution": 0.10624245554208755
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 13.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 13.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-4",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.011728746816515923,
+      "prediction_info": {
+        "predicted_class_index": 1,
+        "predicted_class_name": "Low_Utility",
+        "confidence_score": 0.22434066236019135,
+        "reconstructed_prediction_margin": 0.14182201027870178
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 14.0,
+          "shap_contribution": 0.1300932615995407
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 14.0,
+          "shap_contribution": 0.1300932615995407
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 14.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 14.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-5",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.017208918929100037,
+      "prediction_info": {
+        "predicted_class_index": 0,
+        "predicted_class_name": "Inactive",
+        "confidence_score": 0.24613885581493378,
+        "reconstructed_prediction_margin": 0.24799759685993195
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 15.0,
+          "shap_contribution": 0.2307886779308319
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 15.0,
+          "shap_contribution": 0.2307886779308319
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 15.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 15.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-6",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.011728746816515923,
+      "prediction_info": {
+        "predicted_class_index": 1,
+        "predicted_class_name": "Low_Utility",
+        "confidence_score": 0.23167075216770172,
+        "reconstructed_prediction_margin": 0.14182201027870178
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 16.0,
+          "shap_contribution": 0.1300932615995407
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 16.0,
+          "shap_contribution": 0.1300932615995407
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 16.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 16.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-7",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.00484662177041173,
+      "prediction_info": {
+        "predicted_class_index": 2,
+        "predicted_class_name": "Steady",
+        "confidence_score": 0.24007801711559296,
+        "reconstructed_prediction_margin": 0.11429890245199203
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 17.0,
+          "shap_contribution": 0.1094522774219513
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 17.0,
+          "shap_contribution": 0.1094522774219513
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 17.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 17.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-8",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.01172247901558876,
+      "prediction_info": {
+        "predicted_class_index": 3,
+        "predicted_class_name": "Bursty",
+        "confidence_score": 0.2319611757993698,
+        "reconstructed_prediction_margin": 0.1429082155227661
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 18.0,
+          "shap_contribution": 0.13118574023246765
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 18.0,
+          "shap_contribution": 0.13118574023246765
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 18.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 18.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-9",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.01719067431986332,
+      "prediction_info": {
+        "predicted_class_index": 4,
+        "predicted_class_name": "Cyclic",
+        "confidence_score": 0.24619369208812714,
+        "reconstructed_prediction_margin": 0.24798043072223663
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 19.0,
+          "shap_contribution": 0.23078975081443787
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 19.0,
+          "shap_contribution": 0.23078975081443787
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 19.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 19.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-10",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.01172247901558876,
+      "prediction_info": {
+        "predicted_class_index": 3,
+        "predicted_class_name": "Bursty",
+        "confidence_score": 0.22462224960327148,
+        "reconstructed_prediction_margin": 0.1429082155227661
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 20.0,
+          "shap_contribution": 0.13118574023246765
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 20.0,
+          "shap_contribution": 0.13118574023246765
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 20.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 20.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-11",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.01172247901558876,
+      "prediction_info": {
+        "predicted_class_index": 3,
+        "predicted_class_name": "Bursty",
+        "confidence_score": 0.22079993784427643,
+        "reconstructed_prediction_margin": 0.11907604336738586
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 21.0,
+          "shap_contribution": 0.1073535606265068
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 21.0,
+          "shap_contribution": 0.1073535606265068
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 21.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 21.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-12",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.01172247901558876,
+      "prediction_info": {
+        "predicted_class_index": 3,
+        "predicted_class_name": "Bursty",
+        "confidence_score": 0.22502116858959198,
+        "reconstructed_prediction_margin": 0.14344555139541626
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 22.0,
+          "shap_contribution": 0.1317230761051178
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 22.0,
+          "shap_contribution": 0.1317230761051178
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 22.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 22.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-13",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.01172247901558876,
+      "prediction_info": {
+        "predicted_class_index": 3,
+        "predicted_class_name": "Bursty",
+        "confidence_score": 0.22502116858959198,
+        "reconstructed_prediction_margin": 0.14344555139541626
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 23.0,
+          "shap_contribution": 0.1317230761051178
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 23.0,
+          "shap_contribution": 0.1317230761051178
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 23.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 23.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    },
+    {
+      "resource_id": "res-lambda-14",
+      "window_end_time": "2026-07-15T00:00:00+00:00",
+      "base_value": 0.01172247901558876,
+      "prediction_info": {
+        "predicted_class_index": 3,
+        "predicted_class_name": "Bursty",
+        "confidence_score": 0.22502116858959198,
+        "reconstructed_prediction_margin": 0.14344555139541626
+      },
+      "top_positive_contributors": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 24.0,
+          "shap_contribution": 0.1317230761051178
+        }
+      ],
+      "top_negative_contributors": [],
+      "all_contributions": [
+        {
+          "feature_name": "invocations_sum",
+          "actual_value": 24.0,
+          "shap_contribution": 0.1317230761051178
+        },
+        {
+          "feature_name": "duration_ms_mean",
+          "actual_value": 24.0,
+          "shap_contribution": 0.0
+        },
+        {
+          "feature_name": "peak_mem_util",
+          "actual_value": 24.0,
+          "shap_contribution": 0.0
+        }
+      ]
+    }
+  ]
+}

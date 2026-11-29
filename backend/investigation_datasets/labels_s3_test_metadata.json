@@ -1,0 +1,55 @@
+{
+  "label_version": "1.0.0",
+  "label_generation_timestamp": "2026-07-19T07:57:15.184046+00:00",
+  "label_generation_method": "oracle_future_window",
+  "service_type": "s3",
+  "dataset_split": "test",
+  "row_count": 70,
+  "label_schema": {
+    "resource_id": "object",
+    "window_end_time": "object",
+    "utilization_profile": "object",
+    "optimization_potential": "float64",
+    "performance_risk": "float64",
+    "label_version": "object",
+    "label_generation_timestamp": "object",
+    "label_generation_method": "object"
+  },
+  "exclusion_metrics": {
+    "total_samples_processed": 75,
+    "samples_labeled": 70,
+    "samples_excluded_insufficient_telemetry": 5,
+    "exclusion_reasons": {
+      "resource_terminated_early": 0,
+      "insufficient_telemetry_coverage": 5
+    }
+  },
+  "distribution_statistics": {
+    "utilization_profile_counts": {
+      "Steady": 70
+    },
+    "utilization_profile_ratios_pct": {
+      "Steady": 100.0
+    },
+    "optimization_potential": {
+      "count": 70.0,
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 0.0
+    },
+    "performance_risk": {
+      "count": 70.0,
+      "mean": 0.8120314285714286,
+      "std": 0.1595838369851881,
+      "min": 0.503,
+      "25%": 0.6985250000000001,
+      "50%": 0.7073,
+      "75%": 1.0,
+      "max": 1.0
+    }
+  }
+}
